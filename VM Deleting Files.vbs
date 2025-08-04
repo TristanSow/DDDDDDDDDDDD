@@ -33,7 +33,7 @@ html = "<html><head><title>My Computer</title>" & _
        "    index++;" & _
        "    setTimeout(fakeDelete, 1500);" & _
        "  } else {" & _
-       "    status.textContent = 'All files deleted! Just kidding :)';" & _
+       "    status.textContent = 'All files deleted;" & _
        "  }" & _
        "}" & _
        "setTimeout(fakeDelete, 2000);" & _
@@ -71,3 +71,4 @@ Sub SetCursorPos(x,y)
     ' You can run a helper exe or powershell for real mouse movement,
     ' but for safety, we keep it empty here.
 End Sub
+
